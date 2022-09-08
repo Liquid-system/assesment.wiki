@@ -6,4 +6,4 @@
 
 ## 診断結果
 
-[こちら](Results)
+[こちら](https://liquid-system.github.io/assesment/assessment.html)
